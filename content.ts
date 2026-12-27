@@ -179,6 +179,13 @@ export const stack = [
 export const testimonials = [
   {
     quote:
+      "…he was a standout contributor to our team. His technical curiosity and creativity helped us turn emerging GenAI capabilities into practical, impactful solutions.",
+    name: "Andy Armstrong",
+    title: "Quality Assurance & Software Development, Apple",
+    photo: "/images/profile_aa.jpg",
+  },
+  {
+    quote:
       "Ron is a highly intelligent, motivated, and creative problem solver… I have no hesitation in recommending him to anyone.",
     name: "Richard Piedra",
     title: "Director of Quality Assurance, Conduce",

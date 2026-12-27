@@ -196,7 +196,7 @@ h1, h2, h3, p, figure, blockquote { margin: 0; }
 
 /* Testimonials */
 .quotes { display: flex; flex-wrap: wrap; gap: 24px; }
-.quote { flex: 1 1 320px; min-width: 0; padding: 32px; border: 1px solid var(--line); border-radius: 16px; display: flex; flex-direction: column; gap: 24px; }
+.quote { flex: 1 1 400px; min-width: 0; padding: 32px; border: 1px solid var(--line); border-radius: 16px; display: flex; flex-direction: column; gap: 24px; }
 .quote blockquote { font-size: 18px; line-height: 1.55; letter-spacing: -0.01em; }
 .quote figcaption { margin-top: auto; font-size: 14px; display: flex; align-items: center; gap: 14px; }
 .quote figcaption img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
