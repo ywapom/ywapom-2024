@@ -176,7 +176,13 @@ export const stack = [
   },
 ];
 
-export const testimonials = [
+export const testimonials: { quote: string; name: string; title: string; photo?: string }[] = [
+  {
+    quote:
+      "I had the pleasure of managing Ron at Apple, where he was a standout contributor to our team. His technical curiosity and creativity helped us turn emerging GenAI capabilities into practical, impactful solutions. I thoroughly enjoyed working with Ron and hope to have the opportunity to do so again soon.",
+    name: "Andy Armstrong",
+    title: "Quality Assurance & Software Development, Apple",
+  },
   {
     quote:
       "Ron is a highly intelligent, motivated, and creative problem solver… I have no hesitation in recommending him to anyone.",
