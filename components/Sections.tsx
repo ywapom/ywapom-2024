@@ -230,13 +230,7 @@ export function Testimonials() {
           <figure className="quote" key={t.name}>
             <blockquote>“{t.quote}”</blockquote>
             <figcaption>
-              {t.photo ? (
-                <img src={t.photo} alt={t.name} loading="lazy" />
-              ) : (
-                <span className="quote-initials" aria-hidden="true">
-                  {t.name.split(" ").map((w) => w[0]).join("")}
-                </span>
-              )}
+              <img src={t.photo} alt={t.name} loading="lazy" />
               <div>
                 <strong>{t.name}</strong>
                 <span className="muted">{t.title}</span>
